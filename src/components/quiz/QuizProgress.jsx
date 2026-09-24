@@ -1,0 +1,1 @@
+export default function QuizProgress({step,total}){return <div className="quiz-progress"><div className="quiz-progress-label"><span>Question {step+1} of {total}</span><small>{step===total-1?'Final step':'A few more moments'}</small></div><div className="quiz-progress-track"><i style={{width:`${((step+1)/total)*100}%`}}/></div></div>}

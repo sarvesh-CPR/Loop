@@ -1,0 +1,1 @@
+import { Check } from 'lucide-react'; export default function ProductFeatures({ features=[] }) { return <><h4>Why you’ll love it</h4><ul className="check-list">{features.map(feature=><li key={feature}><Check size={17}/>{feature}</li>)}</ul></> }

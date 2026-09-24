@@ -1,0 +1,4 @@
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import { productAssets } from '../../data/assets';
+export default function LatestDrops(){return <section className="latest-drops section"><div className="latest-drop"><img src={productAssets.latestSwitch} alt="Switch 2"/><div><span className="eyebrow">Latest drop</span><h2>Switch 2</h2><p>Discover total comfort and control in any setting with adjustable noise relief.</p><Link className="button button-dark" to="/product/switch-2">Shop Switch 2 <ArrowRight size={16}/></Link></div></div><div className="latest-drop"><img src={productAssets.latestDream} alt="Dream"/><div><span className="eyebrow">Latest drop</span><h2>Dream</h2><p>Wake up fully recharged with ultra-comfy earplugs engineered for sleep.</p><Link className="button button-dark" to="/product/dream">Shop Dream <ArrowRight size={16}/></Link></div></div></section>}

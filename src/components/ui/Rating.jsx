@@ -1,0 +1,1 @@
+import { Star } from 'lucide-react'; export default function Rating({ value, reviews }) { return <div className="rating"><Star size={13} fill="currentColor" /> {value} {reviews != null && <span>({reviews})</span>}</div> }

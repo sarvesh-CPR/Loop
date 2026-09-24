@@ -1,0 +1,1 @@
+export const getQuizWinner = (answers) => answers.reduce((winner, answer) => answers.filter((value) => value === answer).length > answers.filter((value) => value === winner).length ? answer : winner, answers[0])

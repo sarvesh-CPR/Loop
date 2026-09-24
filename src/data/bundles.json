@@ -1,0 +1,5 @@
+[
+  {"id":"starter-set","name":"The Starter Set","tagline":"Three little rituals. One very good day.","items":["Calm Cans","Deep Focus","Reset Mints"],"price":58,"oldPrice":70,"color":"#ead8ca"},
+  {"id":"wind-down","name":"The Wind Down","tagline":"Your evening, made softer.","items":["Sleep Softies","Unwind Gummies"],"price":40,"oldPrice":51,"color":"#ded6e6"},
+  {"id":"good-morning","name":"Good Morning Club","tagline":"A brighter start, every day.","items":["Bright Days","Deep Focus"],"price":46,"oldPrice":56,"color":"#eee0c8"}
+]

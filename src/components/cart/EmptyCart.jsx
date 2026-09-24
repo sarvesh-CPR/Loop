@@ -1,0 +1,1 @@
+import { ShoppingBag } from 'lucide-react'; import { Link } from 'react-router-dom'; export default function EmptyCart(){return <div className="empty-state page-empty"><ShoppingBag size={38}/><h3>Your bag is empty.</h3><p>There’s always room for one tiny ritual.</p><Link className="button button-dark" to="/shop">Shop all</Link></div>}

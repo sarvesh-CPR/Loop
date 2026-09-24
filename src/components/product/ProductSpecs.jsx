@@ -1,0 +1,1 @@
+export default function ProductSpecs({ specs=[], included=[] }) { return <div className="detail-panels"><details open><summary>Specifications</summary><ul>{specs.map(x=><li key={x}>{x}</li>)}</ul></details><details><summary>Included in the box</summary><ul>{included.map(x=><li key={x}>{x}</li>)}</ul></details></div> }

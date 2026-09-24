@@ -1,0 +1,1 @@
+import SectionHeader from '../ui/SectionHeader'; import ProductGrid from './ProductGrid'; export default function RelatedProducts({ products }) { return <section className="section related"><SectionHeader eyebrow="Keep exploring" title="You might also like"/><ProductGrid products={products}/></section> }

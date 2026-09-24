@@ -1,0 +1,1 @@
+export default function ProductInfo({description}){return <p className="lead">{description}</p>}

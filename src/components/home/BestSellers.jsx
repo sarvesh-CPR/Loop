@@ -1,0 +1,1 @@
+import products from '../../data/products'; import ProductGrid from '../product/ProductGrid'; export default function BestSellers(){return <ProductGrid products={products.filter(p=>p.rating>=4.8).slice(0,4)}/> }
